@@ -1,6 +1,6 @@
 # Safar · 5-minute pitch script
 
-**Deck:** [finals-pitch.html](finals-pitch.html) (13 slides). About 700 spoken words at a calm pace. Lines in quotes are spoken. Words in **bold** are printed on the slide, so the judges hear what they read. *Cues* are for you.
+**Deck:** [finals-pitch.html](finals-pitch.html) (13 slides). About 680 spoken words at a calm pace. Lines in quotes are spoken. Words in **bold** are key names and numbers from the slides. *Cues* are for you.
 
 | # | Slide | Time |
 | --- | --- | --- |
@@ -26,81 +26,81 @@
 
 > *Scene 1:* "**Imagine finally going on your dream holiday with your closest friends.** Aminah, Jun, Mei and Daniel. Four friends, one dream trip to Japan."
 
-> *Scene 2:* "**Everyone wants to explore local cuisine. But finding a suitable dining option isn't always straightforward.** Aminah asks: is this place halal? The answer: **halal status unavailable.** The nearest option is **18 minutes away.**"
+> *Scene 2:* "**Everyone wants to explore local cuisine. But finding a suitable dining option isn't always easy.** Aminah asks: is this place halal? The answer: **halal status unavailable.** The nearest option is **18 minutes away.**"
 
 > *Scene 3:* "**And for Muslim travellers, prayer is an essential part of the journey.** In Kyoto, Aminah gets the reminder: **prayer time approaching.** Where can she pray nearby? And Daniel sees that **Kiyomizu will run late.**"
 
-> *Scene 4:* "**Different apps, fragmented information and endless group coordination.** Four different apps. One very complicated trip."
+> *Scene 4:* "**Different apps, scattered information and endless group messages.** Four different apps. One very complicated trip."
 
 > *Scene 5:* "**The problem isn't that we travel differently. It's that our planning tools don't bring our differences together.**"
 
-> *Scene 6:* "**What if we could bring everyone's needs together in one seamless travel experience?**"
+> *Scene 6:* "**What if one app could bring everyone's needs together?**"
 
 ### 2 · Safar (0:55–1:10)
 
-> "That's Safar, **the Muslim Travel OS**: **prayer-aware planning, halal discovery and group decisions in one workspace.** We're **Team Ds Gang.**"
+> "That's Safar, **the Muslim Travel OS**: one place to plan prayer times, halal food and group choices. We're **Team Ds Gang.**"
 
 ### 3 · The market (1:10–1:30)
 
 *→ reveals each figure.*
 
-> "There were **196 million international Muslim arrivals in 2025**, and **annual Muslim travel spending** is projected to reach **310 billion dollars by 2030**. And it's not only pilgrimage. It's **faith journeys and everyday holidays**: **food, culture and meaningful travel.**"
+> "In 2025, Muslim travellers made **196 million** trips abroad, and by 2030 they're expected to spend **310 billion dollars** a year. And it's not only pilgrimage. It's **faith journeys and everyday holidays**: **food, culture and meaningful travel.**"
 
 ### 4 · How travellers plan today (1:30–1:50)
 
 *→ reveals the tools, the gap, then Safar.*
 
-> "Today, people use good tools that each do one job. **Wanderlog** for **shared itineraries, maps and reservations.** **HalalTrip** for **halal discovery, mosques and prayer tools.** **WhatsApp and Sheets** for the conversation and **a manually maintained schedule.** No single tool connects **food evidence, prayer windows and a group decision.** Safar is **a shared itinerary that carries member requirements into planning decisions.**"
+> "Today, people use good tools that each do one job. **Wanderlog** for **shared itineraries, maps and reservations.** **HalalTrip** for **halal discovery, mosques and prayer tools.** **WhatsApp and Sheets** for the chat, and a schedule someone updates by hand. No single tool connects **food evidence, prayer windows and a group decision.** Safar is one shared plan that keeps everyone's needs in mind."
 
 ### 5 · The problem (1:50–2:10)
 
 *→ reveals each problem, then the community posts.*
 
-> "Our research kept showing three problems. **Prayer blind spots**: a prayer time **also needs a nearby place and room in the itinerary.** **Scattered halal checks**: **maps, menus and social posts each hold only part of the food evidence.** And **mixed-group friction**: **a majority vote can leave a strict need unresolved and companions waiting.**"
+> "Our research kept showing three problems. **Prayer blind spots**: knowing the prayer time isn't enough. You also need a place nearby, and time in the plan. **Scattered halal checks**: the answer is spread across maps, menus and social posts. And **mixed-group friction**: when the group votes, one person's needs can get left out, and the others end up waiting."
 
 ### 6 · Our answer (2:10–2:30)
 
 *→ reveals each answer.*
 
-> "So **every pain has a product response.** **Dynamic prayer anchoring** makes prayer windows and nearby facilities part of the shared day. A **location-based Halal Radar** shows each nearby option with its evidence. And **AI compromise and split planning** suggests a middle ground, or parallel activities **with a regroup point.**"
+> "So **every pain has a product response.** **Prayer anchoring** puts prayer times and nearby prayer places right into the day's plan. The **Halal Radar** shows food nearby, and why each place is marked halal. And when the group can't agree, Safar suggests a middle ground, or lets people split up for a while and meet again later."
 
 ### 7 · Two paths (2:30–2:50)
 
 *→ reveals each path, then the regroup bar.*
 
-> "Think back to Aminah and Jun. **One app, two paths.** Aminah, the **Muslim member**, sets her **halal requirements and prayer preferences**, then visits **a nearby prayer place and checks wudu facilities.** Jun, the **non-Muslim companion**, sees **the same itinerary and the planned prayer break**, and **chooses a nearby café.** Then they **regroup at an agreed place and time.**"
+> "Think back to Aminah and Jun. **One app, two paths.** Aminah, the **Muslim member**, sets her halal and prayer needs, then visits a nearby prayer place, where she can also do wudu. Jun, the **non-Muslim companion**, sees the same plan, including the prayer break, and **chooses a nearby café.** Then they **regroup at an agreed place and time.**"
 
 ### 8 · The workspace (2:50–3:00)
 
-> "It all lives in **the Safar travel workspace**, where **the itinerary, map and group context stay together**: **shared itinerary, prayer context, map and weather, and group decisions.**"
+> "It all lives in **the Safar travel workspace**, where the plan, the map and the group stay together: prayer times, weather and group choices, all in one view."
 
 ### 9 · Three more tools (3:00–3:20)
 
 *→ reveals each tool.*
 
-> "And **three tools for the rest of the journey.** The **Social Spot Extractor** turns a supported social link into places to review. The **AI Document Vault** checks **passport dates and booking details**, and spots **missing hotel nights.** **Transit and Disruption Support** watches flights and weather, and proposes **a schedule resync.**"
+> "And **three tools for the rest of the journey.** Paste a social media link, and Safar pulls out the places in it. Upload your passport or bookings, and it checks the dates and spots nights with no hotel. And if a flight is late or the weather turns, it suggests a new plan for the group."
 
 ### 10 · Launch (3:20–3:40)
 
 *→ reveals the audience, then revenue.*
 
-> "We'll launch in **Malaysia**, with **mixed university and corporate travel groups**: **Muslim and non-Muslim members travelling together.** We start with **Tokyo and Kyoto**, then **Istanbul**, and later **Makkah and Madinah.** This is **a business model to validate**: **Freemium and Pro** plans, **travel-agency APIs**, and **halal dining referrals.**"
+> "We'll launch in **Malaysia**, with **mixed university and corporate travel groups**: **Muslim and non-Muslim members travelling together.** We start with **Tokyo and Kyoto**, then **Istanbul**, and later **Makkah and Madinah.** We still need to test how we earn money: a free plan with a paid upgrade, selling our tools to travel agencies, and small fees from halal restaurants we recommend."
 
 ### 11 · How it's built (3:40–4:05)
 
 *→ reveals each layer, the loop, then security.*
 
-> "**One request. Multiple intelligent services. One seamless journey.** The **traveller experience** is a **React 19 web app**, with the **prayer engine calculating prayer times locally.** One **Vercel API router** handles **planning rules and guard rails**, with **Firebase** to **sync, store and secure** the trip. It calls **Gemini, with Groq as a fallback**, plus **Google Places and OpenStreetMap** to **find halal with ease.** The result is a **personalised travel experience**, with **security by design**: **secret API keys remain server-side.**"
+> "Here's how it works. The app runs on your phone or laptop, and works out prayer times right on the device. Our server on **Vercel** builds the plan and keeps costs under control, and **Firebase** keeps everyone's trip in sync. For AI we use **Gemini**, with **Groq** as a backup, and Google and OpenStreetMap for places. The result is a plan made for your group, and our secret keys never leave the server."
 
 ### 12 · Safar in action (4:05–4:45)
 
 *Switch to the demo tab, or press B for the screenshots if the connection is weak.*
 
-> "Let's see **one Japan trip, from a saved idea to a coordinated day.** First, **social discovery**: we **review candidate places from a supported link.** Then **prayer and food**: we **inspect a prayer window and a food evidence label.** Next, **group compromise**: the **Ichiran conflict, an alternative and a regroup.** Finally, a **document check**: **booking fields and a hotel coverage gap.**"
+> "Let's see **one Japan trip, from a saved idea to a coordinated day.** First, **social discovery**: we pull places from a social media link. Then **prayer and food**: we check a prayer time, and why a place is marked halal. Next, **group compromise**: a food clash at Ichiran, another option, and a place to meet again. Finally, a **document check**: the booking details, and a night with no hotel."
 
 ### 13 · Close (4:45–5:00)
 
-> "Aminah, Jun, Mei and Daniel shouldn't have to choose between their friends and their needs. With Safar, it's **a shared trip where prayer, food needs and group choices shape the plan together.** **Faith first. Group first. Travel better. Thank you. We are Team Ds Gang.**"
+> "Aminah, Jun, Mei and Daniel shouldn't have to choose between their friends and their needs. With Safar, it's one trip where prayer, food and group choices all fit together. **Faith first. Group first. Travel better. Thank you. We are Team Ds Gang.**"
 
 ---
 
